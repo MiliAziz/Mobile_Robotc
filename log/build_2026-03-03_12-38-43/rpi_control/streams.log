@@ -1,0 +1,25 @@
+[0.779s] Invoking command in '/home/aziz/projet3a_ws/src/rpi_control': PYTHONPATH=/home/aziz/projet3a_ws/build/rpi_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rpi_control build --build-base /home/aziz/projet3a_ws/build/rpi_control/build install --record /home/aziz/projet3a_ws/build/rpi_control/install.log --single-version-externally-managed install_data
+[0.980s] running egg_info
+[0.980s] writing ../../build/rpi_control/rpi_control.egg-info/PKG-INFO
+[0.980s] writing dependency_links to ../../build/rpi_control/rpi_control.egg-info/dependency_links.txt
+[0.981s] writing entry points to ../../build/rpi_control/rpi_control.egg-info/entry_points.txt
+[0.981s] writing requirements to ../../build/rpi_control/rpi_control.egg-info/requires.txt
+[0.981s] writing top-level names to ../../build/rpi_control/rpi_control.egg-info/top_level.txt
+[0.982s] reading manifest file '../../build/rpi_control/rpi_control.egg-info/SOURCES.txt'
+[0.983s] writing manifest file '../../build/rpi_control/rpi_control.egg-info/SOURCES.txt'
+[0.983s] running build
+[0.983s] running build_py
+[0.983s] copying rpi_control/controller.py -> /home/aziz/projet3a_ws/build/rpi_control/build/lib/rpi_control
+[0.983s] running install
+[0.983s] running install_lib
+[0.984s] copying /home/aziz/projet3a_ws/build/rpi_control/build/lib/rpi_control/controller.py -> /home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages/rpi_control
+[0.984s] byte-compiling /home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages/rpi_control/controller.py to controller.cpython-310.pyc
+[0.986s] running install_data
+[0.986s] running install_egg_info
+[0.988s] removing '/home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages/rpi_control-0.0.0-py3.10.egg-info' (and everything under it)
+[0.988s] Copying ../../build/rpi_control/rpi_control.egg-info to /home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages/rpi_control-0.0.0-py3.10.egg-info
+[0.988s] running install_scripts
+[1.003s] Installing controller script to /home/aziz/projet3a_ws/install/rpi_control/lib/rpi_control
+[1.003s] Installing lidar_reader script to /home/aziz/projet3a_ws/install/rpi_control/lib/rpi_control
+[1.003s] writing list of installed files to '/home/aziz/projet3a_ws/build/rpi_control/install.log'
+[1.027s] Invoked command in '/home/aziz/projet3a_ws/src/rpi_control' returned '0': PYTHONPATH=/home/aziz/projet3a_ws/build/rpi_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aziz/projet3a_ws/install/rpi_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rpi_control build --build-base /home/aziz/projet3a_ws/build/rpi_control/build install --record /home/aziz/projet3a_ws/build/rpi_control/install.log --single-version-externally-managed install_data

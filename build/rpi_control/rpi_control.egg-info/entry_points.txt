@@ -1,0 +1,4 @@
+[console_scripts]
+controller = rpi_control.controller:main
+lidar_reader = rpi_control.lidar_reader:main
+

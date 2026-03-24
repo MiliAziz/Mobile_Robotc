@@ -1,0 +1,28 @@
+ssh slam@172.20.10.11
+
+
+RPI : 
+
+ros2 launch turtlebot3_bringup robot.launch.py
+ros2 launch ~/turtlebot3_launch/camera_with_compressed.launch.py
+
+
+
+PC : 
+
+ros2 run turtlebot3_teleop teleop_keyboard
+
+ros2 run rpi_cam yolo_bottle 
+ros2 run rpi_control lidar_reader 
+
+
+Launch :
+
+ros2 launch ~/turtlebot3_launch/bringup_with_camera.launch.py
+
+ros2 launch rpi_control yolo_and_lidar.launch.py 
+
+ros2 run rpi_control controller
+
+nautilus /tmp/bottle_logs
+

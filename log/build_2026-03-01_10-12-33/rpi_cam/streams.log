@@ -1,0 +1,22 @@
+[0.687s] Invoking command in '/home/aziz/projet3a_ws/src/rpi_cam': PYTHONPATH=/home/aziz/projet3a_ws/build/rpi_cam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aziz/projet3a_ws/install/rpi_cam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rpi_cam build --build-base /home/aziz/projet3a_ws/build/rpi_cam/build install --record /home/aziz/projet3a_ws/build/rpi_cam/install.log --single-version-externally-managed install_data
+[0.864s] running egg_info
+[0.864s] writing ../../build/rpi_cam/rpi_cam.egg-info/PKG-INFO
+[0.865s] writing dependency_links to ../../build/rpi_cam/rpi_cam.egg-info/dependency_links.txt
+[0.865s] writing entry points to ../../build/rpi_cam/rpi_cam.egg-info/entry_points.txt
+[0.865s] writing requirements to ../../build/rpi_cam/rpi_cam.egg-info/requires.txt
+[0.865s] writing top-level names to ../../build/rpi_cam/rpi_cam.egg-info/top_level.txt
+[0.866s] reading manifest file '../../build/rpi_cam/rpi_cam.egg-info/SOURCES.txt'
+[0.866s] writing manifest file '../../build/rpi_cam/rpi_cam.egg-info/SOURCES.txt'
+[0.866s] running build
+[0.866s] running build_py
+[0.867s] running install
+[0.867s] running install_lib
+[0.868s] running install_data
+[0.868s] running install_egg_info
+[0.869s] removing '/home/aziz/projet3a_ws/install/rpi_cam/lib/python3.10/site-packages/rpi_cam-0.0.0-py3.10.egg-info' (and everything under it)
+[0.869s] Copying ../../build/rpi_cam/rpi_cam.egg-info to /home/aziz/projet3a_ws/install/rpi_cam/lib/python3.10/site-packages/rpi_cam-0.0.0-py3.10.egg-info
+[0.869s] running install_scripts
+[0.883s] Installing image_viewer script to /home/aziz/projet3a_ws/install/rpi_cam/lib/rpi_cam
+[0.883s] Installing yolo_bottle script to /home/aziz/projet3a_ws/install/rpi_cam/lib/rpi_cam
+[0.883s] writing list of installed files to '/home/aziz/projet3a_ws/build/rpi_cam/install.log'
+[0.900s] Invoked command in '/home/aziz/projet3a_ws/src/rpi_cam' returned '0': PYTHONPATH=/home/aziz/projet3a_ws/build/rpi_cam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aziz/projet3a_ws/install/rpi_cam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/rpi_cam build --build-base /home/aziz/projet3a_ws/build/rpi_cam/build install --record /home/aziz/projet3a_ws/build/rpi_cam/install.log --single-version-externally-managed install_data

@@ -1,0 +1,4 @@
+[console_scripts]
+image_viewer = rpi_cam.image_viewer:main
+yolo_bottle = rpi_cam.yolo_bottle:main
+
